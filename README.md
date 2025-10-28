@@ -1,2 +1,0 @@
-# Deportic
-proyecto universidad
